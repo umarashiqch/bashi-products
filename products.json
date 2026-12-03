@@ -81,9 +81,9 @@
     "slug": "channel-set-gold-huggie-earrings",
     "sku": "BJ-E101",
     "permalink": "https://bashi.pk/product/channel-set-gold-huggie-earrings/",
-    "on_sale": true,
-    "price": "599",
-    "regular_price": "1200",
+    "on_sale": false,
+    "price": "1000",
+    "regular_price": "1000",
     "currency": "PKR",
     "in_stock": true,
     "categories": [
