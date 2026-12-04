@@ -1259,7 +1259,7 @@
     "price": "499",
     "regular_price": "2000",
     "currency": "PKR",
-    "in_stock": false,
+    "in_stock": true,
     "categories": [
       "Necklaces",
       "Pendant Necklaces"
