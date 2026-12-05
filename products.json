@@ -828,9 +828,9 @@
     "slug": "greek-key-wide-gold-bangles",
     "sku": "BJ-B102",
     "permalink": "https://bashi.pk/product/greek-key-wide-gold-bangles/",
-    "on_sale": true,
-    "price": "1199",
-    "regular_price": "2200",
+    "on_sale": false,
+    "price": "0",
+    "regular_price": "0",
     "currency": "PKR",
     "in_stock": true,
     "categories": [
