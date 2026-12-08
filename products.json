@@ -926,7 +926,7 @@
     "price": "699",
     "regular_price": "1500",
     "currency": "PKR",
-    "in_stock": false,
+    "in_stock": true,
     "categories": [
       "Everyday Sets",
       "Jewelry Sets"
