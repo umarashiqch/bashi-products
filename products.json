@@ -57,7 +57,7 @@
     "price": "499",
     "regular_price": "499",
     "currency": "PKR",
-    "in_stock": true,
+    "in_stock": false,
     "categories": [
       "Rings",
       "Statement Rings"
